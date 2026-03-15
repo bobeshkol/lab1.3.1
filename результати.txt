@@ -1,0 +1,27 @@
+input01.txt
+PS C:\Users\user\visual_code> python main.py
+Фігура з найбільшою площею:
+Circle 1385.4423602330987
+
+Фігура з найбільшим периметром:
+Rectangle 54.0
+
+
+
+input02.txt
+PS C:\Users\user\visual_code> & c:\Users\user\visual_code\.venv\Scripts\python.exe c:/Users/user/visual_code/main.py
+Фігура з найбільшою площею:
+Circle 1963.4954084936207
+
+Фігура з найбільшим периметром:
+Circle 31.41592653589793
+
+
+
+input03.txt
+PS C:\Users\user\visual_code> & c:\Users\user\visual_code\.venv\Scripts\python.exe c:/Users/user/visual_code/main.py
+Фігура з найбільшою площею:
+Circle 1963.4954084936207
+
+Фігура з найбільшим периметром:
+Rectangle 60.0
